@@ -86,7 +86,3 @@ These are the most common things you'll need to do, when migrating from MediatR 
 # Changelog
 
 See the [CHANGELOG](CHANGELOG.md) for a list of changes and new features.
-
-# Documentation
-
-Auto generated documentation via [DocFx](https://github.com/dotnet/docfx) is available here: https://steffenskov.github.io/FreeMediator/
